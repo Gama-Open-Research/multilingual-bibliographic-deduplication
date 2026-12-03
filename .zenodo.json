@@ -1,43 +1,29 @@
 {
   "title": "Replication Data and Benchmark Suite for: Algorithmic Anglocentrism in Bibliographic Entity Resolution",
   "upload_type": "dataset",
-  "description": "Reproducible empirical corpus (4,882 unique peer-reviewed open-access journal articles across Portuguese, Spanish, and English strata), curated edge-case sets, Monte Carlo simulation scripts comparing five R bibliographic deduplication and merging engines (bibliolatam, bibliometrix::mergeDbSources, bibliometrix::duplicatedMatching, synthesisr, and ASySD), asymptotic scaling benchmarks, and downstream citation-network impact evaluation.",
+  "description": "<p>Reproducible empirical corpus (4,882 unique peer-reviewed open-access journal articles across Portuguese, Spanish, and English strata), curated edge-case sets, Monte Carlo simulation scripts comparing five R bibliographic deduplication and merging engines (<code>bibliolatam</code>, <code>bibliometrix::mergeDbSources</code>, <code>bibliometrix::duplicatedMatching</code>, <code>synthesisr</code>, and <code>ASySD</code>), asymptotic scaling benchmarks, and downstream citation-network impact evaluation.</p><p>The deterministic multilingual entity-resolution and citation-merging engine evaluated across these scripts is implemented and actively used in the <a href=\"https://github.com/BRAN-Org/bibliolatam\">BRAN-Org/bibliolatam</a> R package (<code>R/merge_bibliolatam.R</code>, Zenodo DOI: <code>10.5281/zenodo.23623700</code>).</p>",
   "creators": [
     {
       "name": "Gama, Gabriel",
+      "affiliation": "BRAN Org",
       "orcid": "0009-0000-3113-9820"
-    }
-  ],
-  "contributors": [
+    },
     {
       "name": "BRAN Org",
-      "type": "HostingInstitution"
+      "affiliation": "BRAN Org"
     }
   ],
   "license": "CC-BY-4.0",
   "access_right": "open",
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/BRAN-Org/bibliolatam",
-      "relation": "isSupplementTo",
-      "resource_type": "software"
-    },
-    {
-      "identifier": "10.5281/zenodo.23623700",
-      "relation": "references",
-      "resource_type": "software"
-    }
-  ],
-  "notes": "The deterministic multilingual entity-resolution and citation-merging engine evaluated in this benchmark suite is currently implemented and actively used in the BRAN-Org/bibliolatam R package (https://github.com/BRAN-Org/bibliolatam).",
   "keywords": [
     "scientometrics",
     "bibliometrics",
-    "bibliographic deduplication",
-    "entity resolution",
+    "bibliographic-deduplication",
+    "entity-resolution",
     "multilingualism",
-    "diamond open access",
-    "citation networks",
-    "Monte Carlo simulation",
-    "R"
+    "diamond-open-access",
+    "citation-networks",
+    "monte-carlo-simulation",
+    "r-stats"
   ]
 }
