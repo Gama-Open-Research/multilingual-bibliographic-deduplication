@@ -10,6 +10,7 @@ authors:
   - name: "BRAN Org"
 repository-code: "https://github.com/BRAN-Org/bibliolatam"
 url: "https://github.com/BRAN-Org/bibliolatam"
+doi: "10.5281/zenodo.24767609"
 license: "CC-BY-4.0"
 version: "1.0.0"
 date-released: "2026-12-02"

@@ -2,7 +2,7 @@
 
 Replication datasets, Monte Carlo simulation scripts, asymptotic scaling benchmarks, and downstream citation-network evaluation for **Algorithmic Anglocentrism in Bibliographic Entity Resolution: Deterministic Multilingual Deduplication and Citation Graph Preservation in Open-Access Databases**.
 
-> **Reference Implementation:** The deterministic entity-resolution and non-destructive citation-merging engine evaluated across these scripts (`merge_bibliolatam` / `deduplicate_internal`) is currently implemented and used in production in the [**`BRAN-Org/bibliolatam`**](https://github.com/BRAN-Org/bibliolatam) R package ([`R/merge_bibliolatam.R`](https://github.com/BRAN-Org/bibliolatam/blob/development/R/merge_bibliolatam.R)).
+> **Reference Implementation & Archival DOIs:** The deterministic entity-resolution and non-destructive citation-merging engine evaluated across these scripts (`merge_bibliolatam` / `deduplicate_internal`) is currently implemented and used in production in the [**`BRAN-Org/bibliolatam`**](https://github.com/BRAN-Org/bibliolatam) R package ([`R/merge_bibliolatam.R`](https://github.com/BRAN-Org/bibliolatam/blob/development/R/merge_bibliolatam.R), Zenodo DOI: [`10.5281/zenodo.23623700`](https://doi.org/10.5281/zenodo.23623700)). This benchmark dataset and replication suite is archived on Zenodo under DOI [`10.5281/zenodo.24767609`](https://doi.org/10.5281/zenodo.24767609).
 
 ## Repository Structure
 
