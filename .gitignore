@@ -1,0 +1,7 @@
+# R session & temporary artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*~
+.DS_Store

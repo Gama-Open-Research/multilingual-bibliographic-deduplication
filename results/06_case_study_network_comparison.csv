@@ -1,0 +1,7 @@
+"pipeline","final_doc_count","doc_count_error","true_unique_entities_retained","false_entity_losses","unremoved_duplicates","theses_falsely_merged_into_journals","mean_cited_refs_per_article","coauthorship_edges","bibliographic_coupling_edges","cocitation_network_edges","runtime_sec"
+"0_Ground_Truth_Oracle",1800,0,1800,0,0,0,4,4168,1168708,66,NA
+"1_Unmerged_Raw_Stack",2400,600,1800,0,600,0,2.84,4168,1367160,66,0
+"2_bibliometrix_mergeDbSources",2065,265,1650,150,415,150,0,4155,0,0,0.443
+"3_synthesisr_deduplicate",1716,-84,1637,163,79,0,0,4168,0,0,8.761
+"4_ASySD_dedup_citations",1891,91,1759,41,132,19,0,4168,0,0,2.017
+"5_bibliolatam_merge_bibliolatam",1808,8,1799,1,9,0,3.44,4168,963062,66,2.201

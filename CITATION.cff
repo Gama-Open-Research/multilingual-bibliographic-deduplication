@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark suite, datasets, or replication code, please cite it using the metadata below."
+type: dataset
+title: "Replication Data and Benchmark Suite for: Algorithmic Anglocentrism in Bibliographic Entity Resolution"
+authors:
+  - family-names: "Gama"
+    given-names: "Gabriel"
+    orcid: "https://orcid.org/0009-0000-3113-9820"
+    email: "gabrielngama@gmail.com"
+  - name: "BRAN Org"
+repository-code: "https://github.com/Gama-Open-Research/multilingual-bibliographic-deduplication"
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2026-12-02"
+keywords:
+  - scientometrics
+  - bibliometrics
+  - entity-resolution
+  - deduplication
+  - multilingualism
+  - diamond-open-access
+  - citation-networks
+  - monte-carlo-simulation

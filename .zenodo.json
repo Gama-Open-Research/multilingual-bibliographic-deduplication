@@ -1,0 +1,30 @@
+{
+  "title": "Replication Data and Benchmark Suite for: Algorithmic Anglocentrism in Bibliographic Entity Resolution",
+  "upload_type": "dataset",
+  "description": "Reproducible empirical corpus (4,882 unique peer-reviewed open-access journal articles across Portuguese, Spanish, and English strata), curated edge-case sets, Monte Carlo simulation scripts comparing five R bibliographic deduplication and merging engines (bibliolatam, bibliometrix::mergeDbSources, bibliometrix::duplicatedMatching, synthesisr, and ASySD), asymptotic scaling benchmarks, and downstream citation-network impact evaluation.",
+  "creators": [
+    {
+      "name": "Gama, Gabriel",
+      "orcid": "0009-0000-3113-9820"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "BRAN Org",
+      "type": "HostingInstitution"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "keywords": [
+    "scientometrics",
+    "bibliometrics",
+    "bibliographic deduplication",
+    "entity resolution",
+    "multilingualism",
+    "diamond open access",
+    "citation networks",
+    "Monte Carlo simulation",
+    "R"
+  ]
+}

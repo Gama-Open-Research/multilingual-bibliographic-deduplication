@@ -1,0 +1,618 @@
+{
+  "morphology_audit": {
+    "EN_CONTROL": {
+      "n_articles": 356,
+      "mean_title_len": 86.89,
+      "pct_with_diacritics": 6.74,
+      "mean_diacritic_edits": 0.09,
+      "mean_diacritic_density_pct": 0.09,
+      "pct_failing_tol95_by_accents_alone": 0,
+      "pct_with_hyphens_or_apostrophes": 26.12,
+      "pct_with_pt_pt_orthography": 0.84,
+      "pct_with_spanish_specific_chars": 0,
+      "pct_compound_surnames": 35.96,
+      "pct_particles_or_agnatic_surnames": 17.7
+    },
+    "PT_BR": {
+      "n_articles": 306,
+      "mean_title_len": 76.36,
+      "pct_with_diacritics": 84.64,
+      "mean_diacritic_edits": 3.39,
+      "mean_diacritic_density_pct": 4.46,
+      "pct_failing_tol95_by_accents_alone": 43.14,
+      "pct_with_hyphens_or_apostrophes": 11.76,
+      "pct_with_pt_pt_orthography": 1.31,
+      "pct_with_spanish_specific_chars": 0.65,
+      "pct_compound_surnames": 44.12,
+      "pct_particles_or_agnatic_surnames": 21.9
+    },
+    "PT_PT": {
+      "n_articles": 345,
+      "mean_title_len": 86.81,
+      "pct_with_diacritics": 92.17,
+      "mean_diacritic_edits": 3.39,
+      "mean_diacritic_density_pct": 4,
+      "pct_failing_tol95_by_accents_alone": 30.72,
+      "pct_with_hyphens_or_apostrophes": 20.87,
+      "pct_with_pt_pt_orthography": 4.93,
+      "pct_with_spanish_specific_chars": 0,
+      "pct_compound_surnames": 22.03,
+      "pct_particles_or_agnatic_surnames": 11.01
+    },
+    "ES_MX": {
+      "n_articles": 422,
+      "mean_title_len": 85.29,
+      "pct_with_diacritics": 77.01,
+      "mean_diacritic_edits": 1.83,
+      "mean_diacritic_density_pct": 2.18,
+      "pct_failing_tol95_by_accents_alone": 6.4,
+      "pct_with_hyphens_or_apostrophes": 14.45,
+      "pct_with_pt_pt_orthography": 4.74,
+      "pct_with_spanish_specific_chars": 12.09,
+      "pct_compound_surnames": 45.73,
+      "pct_particles_or_agnatic_surnames": 9.72
+    },
+    "ES_OTHER": {
+      "n_articles": 354,
+      "mean_title_len": 71.49,
+      "pct_with_diacritics": 79.38,
+      "mean_diacritic_edits": 1.77,
+      "mean_diacritic_density_pct": 2.68,
+      "pct_failing_tol95_by_accents_alone": 14.69,
+      "pct_with_hyphens_or_apostrophes": 6.78,
+      "pct_with_pt_pt_orthography": 0.85,
+      "pct_with_spanish_specific_chars": 18.93,
+      "pct_compound_surnames": 47.74,
+      "pct_particles_or_agnatic_surnames": 13.28
+    }
+  },
+  "oasisbr_bilingual_audit": {
+    "n_oasis": 64,
+    "n_bilingual_concat": 1,
+    "pct": 1.56
+  },
+  "intra_language": [
+    {
+      "stratum": "EN_CONTROL",
+      "engine": "bibliolatam",
+      "recall_mean": 99.25,
+      "recall_sd": 1.69,
+      "fpr_mean": 0.25,
+      "fpr_sd": 0.79,
+      "precision_mean": 99.76,
+      "precision_sd": 0.77
+    },
+    {
+      "stratum": "EN_CONTROL",
+      "engine": "ASySD",
+      "recall_mean": 78.5,
+      "recall_sd": 7.28,
+      "fpr_mean": 49.75,
+      "fpr_sd": 0.79,
+      "precision_mean": 61.09,
+      "precision_sd": 2.33
+    },
+    {
+      "stratum": "EN_CONTROL",
+      "engine": "synthesisr",
+      "recall_mean": 98,
+      "recall_sd": 1.97,
+      "fpr_mean": 100,
+      "fpr_sd": 0,
+      "precision_mean": 49.49,
+      "precision_sd": 0.5
+    },
+    {
+      "stratum": "EN_CONTROL",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 53.25,
+      "recall_sd": 4.42,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 41.46,
+      "precision_sd": 1.98
+    },
+    {
+      "stratum": "EN_CONTROL",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 51,
+      "recall_sd": 4.74,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 40.4,
+      "precision_sd": 2.26
+    },
+    {
+      "stratum": "PT_BR",
+      "engine": "bibliolatam",
+      "recall_mean": 99.25,
+      "recall_sd": 1.21,
+      "fpr_mean": 0.5,
+      "fpr_sd": 1.05,
+      "precision_mean": 99.51,
+      "precision_sd": 1.03
+    },
+    {
+      "stratum": "PT_BR",
+      "engine": "ASySD",
+      "recall_mean": 39.25,
+      "recall_sd": 6.24,
+      "fpr_mean": 50,
+      "fpr_sd": 0,
+      "precision_mean": 43.73,
+      "precision_sd": 3.98
+    },
+    {
+      "stratum": "PT_BR",
+      "engine": "synthesisr",
+      "recall_mean": 76.5,
+      "recall_sd": 5.92,
+      "fpr_mean": 100,
+      "fpr_sd": 0,
+      "precision_mean": 43.29,
+      "precision_sd": 1.83
+    },
+    {
+      "stratum": "PT_BR",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 8.5,
+      "recall_sd": 4.12,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 9.99,
+      "precision_sd": 4.37
+    },
+    {
+      "stratum": "PT_BR",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 8.5,
+      "recall_sd": 4.12,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 9.99,
+      "precision_sd": 4.37
+    },
+    {
+      "stratum": "PT_PT",
+      "engine": "bibliolatam",
+      "recall_mean": 99.5,
+      "recall_sd": 1.05,
+      "fpr_mean": 0.25,
+      "fpr_sd": 0.79,
+      "precision_mean": 99.76,
+      "precision_sd": 0.77
+    },
+    {
+      "stratum": "PT_PT",
+      "engine": "ASySD",
+      "recall_mean": 43.75,
+      "recall_sd": 8.01,
+      "fpr_mean": 50,
+      "fpr_sd": 0,
+      "precision_mean": 46.29,
+      "precision_sd": 4.93
+    },
+    {
+      "stratum": "PT_PT",
+      "engine": "synthesisr",
+      "recall_mean": 82.25,
+      "recall_sd": 5.06,
+      "fpr_mean": 100,
+      "fpr_sd": 0,
+      "precision_mean": 45.09,
+      "precision_sd": 1.59
+    },
+    {
+      "stratum": "PT_PT",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 4,
+      "recall_sd": 3.37,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 4.91,
+      "precision_sd": 4.04
+    },
+    {
+      "stratum": "PT_PT",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 2.75,
+      "recall_sd": 2.49,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 3.45,
+      "precision_sd": 3.04
+    },
+    {
+      "stratum": "ES_MX",
+      "engine": "bibliolatam",
+      "recall_mean": 99,
+      "recall_sd": 1.29,
+      "fpr_mean": 0.5,
+      "fpr_sd": 1.05,
+      "precision_mean": 99.51,
+      "precision_sd": 1.04
+    },
+    {
+      "stratum": "ES_MX",
+      "engine": "ASySD",
+      "recall_mean": 43.25,
+      "recall_sd": 5.28,
+      "fpr_mean": 50,
+      "fpr_sd": 0,
+      "precision_mean": 46.23,
+      "precision_sd": 3.01
+    },
+    {
+      "stratum": "ES_MX",
+      "engine": "synthesisr",
+      "recall_mean": 97.25,
+      "recall_sd": 3.81,
+      "fpr_mean": 100,
+      "fpr_sd": 0,
+      "precision_mean": 49.29,
+      "precision_sd": 1.01
+    },
+    {
+      "stratum": "ES_MX",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 13.5,
+      "recall_sd": 4.28,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 15.08,
+      "precision_sd": 3.99
+    },
+    {
+      "stratum": "ES_MX",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 13,
+      "recall_sd": 4.22,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 14.6,
+      "precision_sd": 3.93
+    },
+    {
+      "stratum": "ES_OTHER",
+      "engine": "bibliolatam",
+      "recall_mean": 99.5,
+      "recall_sd": 1.05,
+      "fpr_mean": 1,
+      "fpr_sd": 1.75,
+      "precision_mean": 99.04,
+      "precision_sd": 1.68
+    },
+    {
+      "stratum": "ES_OTHER",
+      "engine": "ASySD",
+      "recall_mean": 41.75,
+      "recall_sd": 6.24,
+      "fpr_mean": 49.75,
+      "fpr_sd": 0.79,
+      "precision_mean": 45.4,
+      "precision_sd": 3.84
+    },
+    {
+      "stratum": "ES_OTHER",
+      "engine": "synthesisr",
+      "recall_mean": 94.25,
+      "recall_sd": 2.9,
+      "fpr_mean": 98.25,
+      "fpr_sd": 3.34,
+      "precision_mean": 48.96,
+      "precision_sd": 1.26
+    },
+    {
+      "stratum": "ES_OTHER",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 16,
+      "recall_sd": 5.8,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 17.29,
+      "precision_sd": 5.18
+    },
+    {
+      "stratum": "ES_OTHER",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 15.75,
+      "recall_sd": 5.53,
+      "fpr_mean": 75,
+      "fpr_sd": 0,
+      "precision_mean": 17.08,
+      "precision_sd": 4.96
+    }
+  ],
+  "cross_lingual": [
+    {
+      "scenario": "C1_PT_PT_vs_PT_BR_Orthography",
+      "engine": "bibliolatam",
+      "recall_mean": 100,
+      "recall_sd": 0,
+      "fpr_mean": 2.5,
+      "fpr_sd": 2.64
+    },
+    {
+      "scenario": "C1_PT_PT_vs_PT_BR_Orthography",
+      "engine": "ASySD",
+      "recall_mean": 78.24,
+      "recall_sd": 3.97,
+      "fpr_mean": 2,
+      "fpr_sd": 3.5
+    },
+    {
+      "scenario": "C1_PT_PT_vs_PT_BR_Orthography",
+      "engine": "synthesisr",
+      "recall_mean": 89.41,
+      "recall_sd": 6.08,
+      "fpr_mean": 100,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C1_PT_PT_vs_PT_BR_Orthography",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 1.18,
+      "recall_sd": 2.48,
+      "fpr_mean": 100,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C1_PT_PT_vs_PT_BR_Orthography",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 1.18,
+      "recall_sd": 2.48,
+      "fpr_mean": 100,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C2_ES_CompoundSurnames_and_SAN_Traps",
+      "engine": "bibliolatam",
+      "recall_mean": 92,
+      "recall_sd": 4.82,
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C2_ES_CompoundSurnames_and_SAN_Traps",
+      "engine": "ASySD",
+      "recall_mean": 11.71,
+      "recall_sd": 3.42,
+      "fpr_mean": 20,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C2_ES_CompoundSurnames_and_SAN_Traps",
+      "engine": "synthesisr",
+      "recall_mean": 96,
+      "recall_sd": 2.76,
+      "fpr_mean": 100,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C2_ES_CompoundSurnames_and_SAN_Traps",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 21.43,
+      "recall_sd": 3.63,
+      "fpr_mean": 96,
+      "fpr_sd": 4.59
+    },
+    {
+      "scenario": "C2_ES_CompoundSurnames_and_SAN_Traps",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 22,
+      "recall_sd": 4.27,
+      "fpr_mean": 96,
+      "fpr_sd": 4.59
+    },
+    {
+      "scenario": "C3_OAI_Concatenated_Bilingual_NoDOI",
+      "engine": "bibliolatam",
+      "recall_mean": 99.67,
+      "recall_sd": 1.05,
+      "fpr_mean": 1,
+      "fpr_sd": 2.11
+    },
+    {
+      "scenario": "C3_OAI_Concatenated_Bilingual_NoDOI",
+      "engine": "ASySD",
+      "recall_mean": 46.67,
+      "recall_sd": 4.97,
+      "fpr_mean": 3.5,
+      "fpr_sd": 5.3
+    },
+    {
+      "scenario": "C3_OAI_Concatenated_Bilingual_NoDOI",
+      "engine": "synthesisr",
+      "recall_mean": 3.33,
+      "recall_sd": 3.51,
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C3_OAI_Concatenated_Bilingual_NoDOI",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 0,
+      "recall_sd": 0,
+      "fpr_mean": 5,
+      "fpr_sd": 5.27
+    },
+    {
+      "scenario": "C3_OAI_Concatenated_Bilingual_NoDOI",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 0,
+      "recall_sd": 0,
+      "fpr_mean": 5,
+      "fpr_sd": 5.27
+    },
+    {
+      "scenario": "C4_PT_vs_ES_Cognate_Collision",
+      "engine": "bibliolatam",
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C4_PT_vs_ES_Cognate_Collision",
+      "engine": "ASySD",
+      "fpr_mean": 28,
+      "fpr_sd": 6.32
+    },
+    {
+      "scenario": "C4_PT_vs_ES_Cognate_Collision",
+      "engine": "synthesisr",
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C4_PT_vs_ES_Cognate_Collision",
+      "engine": "bm_mergeDbSources",
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C4_PT_vs_ES_Cognate_Collision",
+      "engine": "bm_duplicatedMatching",
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C5_Spanish_Series_With_Subtitle",
+      "engine": "bibliolatam",
+      "fpr_mean": 1.5,
+      "fpr_sd": 2.42
+    },
+    {
+      "scenario": "C5_Spanish_Series_With_Subtitle",
+      "engine": "ASySD",
+      "fpr_mean": 100,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C5_Spanish_Series_With_Subtitle",
+      "engine": "synthesisr",
+      "fpr_mean": 100,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C5_Spanish_Series_With_Subtitle",
+      "engine": "bm_mergeDbSources",
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C5_Spanish_Series_With_Subtitle",
+      "engine": "bm_duplicatedMatching",
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C6a_Translated_With_Shared_DOI",
+      "engine": "bibliolatam",
+      "recall_mean": 100,
+      "recall_sd": 0
+    },
+    {
+      "scenario": "C6a_Translated_With_Shared_DOI",
+      "engine": "ASySD",
+      "recall_mean": 0,
+      "recall_sd": 0
+    },
+    {
+      "scenario": "C6a_Translated_With_Shared_DOI",
+      "engine": "synthesisr",
+      "recall_mean": 100,
+      "recall_sd": 0
+    },
+    {
+      "scenario": "C6a_Translated_With_Shared_DOI",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 100,
+      "recall_sd": 0
+    },
+    {
+      "scenario": "C6a_Translated_With_Shared_DOI",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 0,
+      "recall_sd": 0
+    },
+    {
+      "scenario": "C6b_Translated_NoDOI_With_SO_VL_BP",
+      "engine": "bibliolatam",
+      "recall_mean": 97.67,
+      "recall_sd": 2.25,
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C6b_Translated_NoDOI_With_SO_VL_BP",
+      "engine": "ASySD",
+      "recall_mean": 20,
+      "recall_sd": 0,
+      "fpr_mean": 80,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C6b_Translated_NoDOI_With_SO_VL_BP",
+      "engine": "synthesisr",
+      "recall_mean": 0,
+      "recall_sd": 0,
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C6b_Translated_NoDOI_With_SO_VL_BP",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 0,
+      "recall_sd": 0,
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C6b_Translated_NoDOI_With_SO_VL_BP",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 0,
+      "recall_sd": 0,
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C7_DOI_Separator_Variants_vs_Shifts",
+      "engine": "bibliolatam",
+      "recall_mean": 100,
+      "recall_sd": 0,
+      "fpr_mean": 0,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C7_DOI_Separator_Variants_vs_Shifts",
+      "engine": "ASySD",
+      "recall_mean": 0,
+      "recall_sd": 0,
+      "fpr_mean": 55,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C7_DOI_Separator_Variants_vs_Shifts",
+      "engine": "synthesisr",
+      "recall_mean": 98.67,
+      "recall_sd": 3.22,
+      "fpr_mean": 100,
+      "fpr_sd": 0
+    },
+    {
+      "scenario": "C7_DOI_Separator_Variants_vs_Shifts",
+      "engine": "bm_mergeDbSources",
+      "recall_mean": 100,
+      "recall_sd": 0,
+      "fpr_mean": 98,
+      "fpr_sd": 4.83
+    },
+    {
+      "scenario": "C7_DOI_Separator_Variants_vs_Shifts",
+      "engine": "bm_duplicatedMatching",
+      "recall_mean": 100,
+      "recall_sd": 0,
+      "fpr_mean": 98,
+      "fpr_sd": 4.83
+    }
+  ]
+}

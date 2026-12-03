@@ -1,0 +1,9 @@
+# Data and Code Licensing Notice
+
+## 1. Benchmark Datasets, Curated Edge Cases, and Simulation Outputs (`data/`, `results/`, `docs/`)
+Licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+## 2. Benchmark & Replication R Scripts (`scripts/`, `run_all.sh`, `Dockerfile`)
+Licensed under the **GNU General Public License v3.0 or later (GPL >= 3)**, matching the upstream R ecosystem (`bibliolatam`, `bibliometrix`, `synthesisr`).
+Full license text: https://www.gnu.org/licenses/gpl-3.0.txt

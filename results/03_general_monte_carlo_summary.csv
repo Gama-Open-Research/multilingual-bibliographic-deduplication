@@ -1,0 +1,6 @@
+"engine","recall_mean","recall_sd","fpr_mean","fpr_sd","precision_mean","precision_sd","f1_mean","f1_sd","cr_graph_fused_pct","runtime_mean_sec","runtime_sd_sec"
+"bibliolatam",99.8,0.63,0.2,0.63,99.8,0.62,99.8,0.42,100,0.466,0.027
+"ASySD",93,3.43,63.2,7.67,59.65,2.87,72.63,2.5,0,1.415,0.075
+"synthesisr",88,3.77,100,0,46.79,1.07,61.09,1.82,0,3.468,0.695
+"bibliometrix_mergeDbSources",14.8,5.09,70.2,7.27,17.24,5.07,15.89,5.05,0,0.13,0.013
+"bibliometrix_duplicatedMatching",14.2,5.45,70.2,7.27,16.6,5.51,15.27,5.44,100,2.083,0.168
