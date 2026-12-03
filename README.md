@@ -1,6 +1,8 @@
-# multilingual-bibliographic-deduplication
+# Algorithmic Anglocentrism in Bibliographic Entity Resolution — Benchmark & Replication Suite
 
 Replication datasets, Monte Carlo simulation scripts, asymptotic scaling benchmarks, and downstream citation-network evaluation for **Algorithmic Anglocentrism in Bibliographic Entity Resolution: Deterministic Multilingual Deduplication and Citation Graph Preservation in Open-Access Databases**.
+
+> **Reference Implementation:** The deterministic entity-resolution and non-destructive citation-merging engine evaluated across these scripts (`merge_bibliolatam` / `deduplicate_internal`) is currently implemented and used in production in the [**`BRAN-Org/bibliolatam`**](https://github.com/BRAN-Org/bibliolatam) R package ([`R/merge_bibliolatam.R`](https://github.com/BRAN-Org/bibliolatam/blob/development/R/merge_bibliolatam.R)).
 
 ## Repository Structure
 

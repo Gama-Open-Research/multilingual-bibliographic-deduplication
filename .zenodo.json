@@ -16,6 +16,19 @@
   ],
   "license": "CC-BY-4.0",
   "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/BRAN-Org/bibliolatam",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.23623700",
+      "relation": "references",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "The deterministic multilingual entity-resolution and citation-merging engine evaluated in this benchmark suite is currently implemented and actively used in the BRAN-Org/bibliolatam R package (https://github.com/BRAN-Org/bibliolatam).",
   "keywords": [
     "scientometrics",
     "bibliometrics",

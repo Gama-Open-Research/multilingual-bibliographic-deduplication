@@ -42,7 +42,9 @@ All records in `data/` are real peer-reviewed scholarly works harvested from ope
 
 ---
 
-## 2. Evaluated R Engines
+## 2. Evaluated R Engines & Reference Implementation
+
+The proposed deterministic multilingual entity-resolution and citation-merging engine evaluated in this benchmark suite is actively implemented and used in the [**`BRAN-Org/bibliolatam`**](https://github.com/BRAN-Org/bibliolatam) R package (`R/merge_bibliolatam.R`).
 
 Every simulation evaluates five real packages installed in the R environment:
 1. **`bibliolatam::merge_bibliolatam`** (`similarity_threshold = 0.90`, `match_by = c("doi", "title")`): Proposed deterministic cascade with $O(1)$ triangle-inequality pruning, multilingual/onomastic guardrails, narrow DOI separator-variant resolution, post-title `SO + VL + BP + AU` fallback, and non-destructive `CR`/`DE` set union.
